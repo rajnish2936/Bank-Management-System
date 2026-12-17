@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.SVGPath?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.vbank.controllers.AdminRegisterController" stylesheets="@../css/vbank.css" prefWidth="640" prefHeight="400" minWidth="520" minHeight="400" styleClass="page">
+    <left>
+        <StackPane prefWidth="220" minWidth="140" styleClass="brand-panel">
+            <VBox alignment="CENTER" spacing="6">
+                <SVGPath content="M12 0L24 6V8H0V6Z M3 10H6V19H3Z M10.5 10H13.5V19H10.5Z M18 10H21V19H18Z M0 21H24V24H0Z" styleClass="icon-accent" />
+                <Label text="VBank" styleClass="brand-big" />
+            </VBox>
+        </StackPane>
+    </left>
+    <center>
+        <StackPane>
+            <padding><Insets top="24" right="24" bottom="24" left="24" /></padding>
+            <VBox maxWidth="420" spacing="8" alignment="CENTER_LEFT">
+                <Label text="Admin Registration" styleClass="subtitle" />
+                <Label text="Username:" styleClass="bold" />
+                <TextField fx:id="username" prefHeight="32" />
+                <Label text="Password:" styleClass="bold" />
+                <PasswordField fx:id="password" prefHeight="32" />
+                <Label text="Confirm Password:" styleClass="bold" />
+                <PasswordField fx:id="confirm" prefHeight="32" />
+                <Button text="Register" onAction="#register" styleClass="dark-button" mnemonicParsing="false" maxWidth="Infinity" prefHeight="32" defaultButton="true" />
+                <Label fx:id="status" wrapText="true" />
+            </VBox>
+        </StackPane>
+    </center>
+</BorderPane>

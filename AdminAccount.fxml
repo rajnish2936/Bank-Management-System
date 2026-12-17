@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.SVGPath?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.vbank.controllers.AdminAccountController" stylesheets="@../css/vbank.css" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll">
+    <content>
+        <VBox spacing="16" >
+            <padding><Insets top="16" right="24" bottom="16" left="16" /></padding>
+            <Label text="Admin Account" styleClass="heading" />
+            <VBox maxWidth="340" spacing="6">
+                <Label text="Username:" styleClass="muted" />
+                <TextField fx:id="username" />
+                <Label text="Current Password:" styleClass="muted" />
+                <PasswordField fx:id="currentPassword" />
+                <Label text="New Password (leave empty to keep):" styleClass="muted" />
+                <PasswordField fx:id="newPassword" />
+                <Label text="Confirm New Password:" styleClass="muted" />
+                <PasswordField fx:id="confirmPassword" />
+                <Button text="Save Changes" onAction="#save" styleClass="dark-button" mnemonicParsing="false" maxWidth="Infinity" prefHeight="32" />
+                <Label fx:id="status" wrapText="true" />
+            </VBox>
+        </VBox>
+    </content>
+</ScrollPane>

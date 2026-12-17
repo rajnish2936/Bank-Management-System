@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.SVGPath?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.vbank.controllers.ProfileController" stylesheets="@../css/vbank.css" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll">
+    <content>
+        <VBox spacing="16" >
+            <padding><Insets top="16" right="24" bottom="16" left="16" /></padding>
+            <Label text="My Profile" styleClass="heading" />
+            <HBox spacing="40">
+                <VBox HBox.hgrow="ALWAYS" maxWidth="380" spacing="6">
+                    <Label text="Name:" styleClass="muted" />
+                    <Label fx:id="name" styleClass="value" />
+                    <Label text="Payee Address:" styleClass="muted" />
+                    <Label fx:id="payee" styleClass="value" />
+                    <Label text="Client Since:" styleClass="muted" />
+                    <Label fx:id="joined" styleClass="value" />
+                    <Label text="Change Password" styleClass="subtitle" VBox.vgrow="NEVER"><VBox.margin><Insets top="16" /></VBox.margin></Label>
+                    <Label text="Current Password:" styleClass="muted" />
+                    <PasswordField fx:id="oldPassword" />
+                    <Label text="New Password:" styleClass="muted" />
+                    <PasswordField fx:id="newPassword" />
+                    <Label text="Confirm New Password:" styleClass="muted" />
+                    <PasswordField fx:id="confirmPassword" />
+                    <Button text="Change Password" onAction="#changePassword" styleClass="dark-button" mnemonicParsing="false" maxWidth="Infinity" prefHeight="32" />
+                    <Label fx:id="status" wrapText="true" />
+                </VBox>
+                <VBox prefWidth="160" minWidth="160" spacing="8" alignment="TOP_CENTER">
+                    <ImageView fx:id="photoView" fitWidth="140" fitHeight="140" preserveRatio="true" />
+                    <Button text="Change Photo" onAction="#changePhoto" styleClass="dark-button" mnemonicParsing="false" maxWidth="Infinity" prefHeight="30" />
+                    <Button text="Download Photo" onAction="#downloadPhoto" styleClass="dark-button" mnemonicParsing="false" maxWidth="Infinity" prefHeight="30" />
+                </VBox>
+            </HBox>
+        </VBox>
+    </content>
+</ScrollPane>

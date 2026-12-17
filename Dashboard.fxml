@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll" stylesheets="@../css/vbank.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.vbank.controllers.DashboardController">
+    <content>
+        <VBox spacing="16">
+            <padding><Insets bottom="16" left="16" right="24" top="16" /></padding>
+            <HBox alignment="CENTER_LEFT" spacing="12">
+                <ImageView fx:id="photoView" fitHeight="56" fitWidth="56" preserveRatio="true" />
+                <Label fx:id="greeting" styleClass="heading" text="Welcome" />
+                <Region HBox.hgrow="ALWAYS" />
+                <Label fx:id="today" styleClass="muted" />
+            </HBox>
+            <Label text="My Accounts" />
+            <HBox spacing="14">
+                <AnchorPane maxWidth="440" minHeight="142" minWidth="190" prefHeight="142" prefWidth="262" styleClass="bank-card" HBox.hgrow="ALWAYS">
+                    <Label fx:id="checkingBalance" styleClass="card-balance" text="₹0.00" AnchorPane.leftAnchor="14" AnchorPane.topAnchor="20" />
+                    <Label fx:id="checkingNumber" styleClass="card-text" AnchorPane.leftAnchor="14" AnchorPane.topAnchor="78" />
+                    <Label styleClass="card-title" text="Current Account" AnchorPane.bottomAnchor="14" AnchorPane.leftAnchor="14" />
+                    <SVGPath content="M12 0L24 6V8H0V6Z M3 10H6V19H3Z M10.5 10H13.5V19H10.5Z M18 10H21V19H18Z M0 21H24V24H0Z" styleClass="icon-white" AnchorPane.rightAnchor="12" AnchorPane.topAnchor="8" />
+                    <Region prefHeight="89" prefWidth="31" styleClass="card-strip" AnchorPane.bottomAnchor="0" AnchorPane.rightAnchor="12" />
+                </AnchorPane>
+                <AnchorPane maxWidth="440" minHeight="142" minWidth="190" prefHeight="142" prefWidth="262" styleClass="bank-card" HBox.hgrow="ALWAYS">
+                    <Label fx:id="savingsBalance" styleClass="card-balance" text="₹0.00" AnchorPane.leftAnchor="14" AnchorPane.topAnchor="20" />
+                    <Label fx:id="savingsNumber" styleClass="card-text" AnchorPane.leftAnchor="14" AnchorPane.topAnchor="78" />
+                    <Label styleClass="card-title" text="Savings Account" AnchorPane.bottomAnchor="14" AnchorPane.leftAnchor="14" />
+                    <SVGPath content="M12 0L24 6V8H0V6Z M3 10H6V19H3Z M10.5 10H13.5V19H10.5Z M18 10H21V19H18Z M0 21H24V24H0Z" styleClass="icon-white" AnchorPane.rightAnchor="12" AnchorPane.topAnchor="8" />
+                    <Region prefHeight="89" prefWidth="31" styleClass="card-strip" AnchorPane.bottomAnchor="0" AnchorPane.rightAnchor="12" />
+                </AnchorPane>
+                <VBox minWidth="150" prefWidth="170" spacing="5" styleClass="summary">
+                    <padding><Insets bottom="12" left="12" right="12" top="12" /></padding>
+                    <Label styleClass="small-bold" text="Accounts Summary" />
+                    <Label text="Income" />
+                    <Label fx:id="income" styleClass="income" />
+                    <Separator />
+                    <Label text="Expenses" />
+                    <Label fx:id="expenses" styleClass="expense" />
+                </VBox>
+            </HBox>
+            <HBox spacing="22">
+                <VBox spacing="10" HBox.hgrow="ALWAYS">
+                    <Label text="Latest Transactions" />
+                    <VBox fx:id="latest" spacing="14" />
+                </VBox>
+                <VBox maxWidth="280" minWidth="210" prefWidth="240" spacing="6">
+                    <Label text="Send Money" />
+                    <Label text="Payee Address:" />
+                    <TextField fx:id="payeeField" />
+                    <Label text="Amount In ₹:" />
+                    <TextField fx:id="amountField" />
+                    <Label text="Message:(Optional)" />
+                    <TextArea fx:id="messageField" prefRowCount="3" wrapText="true" />
+                    <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#sendMoney" prefHeight="32" styleClass="dark-button" text="Send Money" />
+                    <Label fx:id="status" wrapText="true" />
+                </VBox>
+            </HBox>
+        </VBox>
+    </content>
+</ScrollPane>

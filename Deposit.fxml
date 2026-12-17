@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll" stylesheets="@../css/vbank.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.vbank.controllers.DepositController">
+    <content>
+        <VBox spacing="20">
+            <padding><Insets bottom="16" left="16" right="24" top="16" /></padding>
+            <HBox alignment="CENTER" spacing="10">
+                <Label styleClass="subtitle" text="Search By Payee Address:" />
+                <TextField fx:id="searchField" prefWidth="200" />
+                <Button mnemonicParsing="false" onAction="#search" prefHeight="32" prefWidth="140" styleClass="dark-button" text="Search"><graphic><SVGPath content="M6 0a6 6 0 1 0 0.01 0Z M6 2.5a3.5 3.5 0 1 1 -0.01 0Z M10 11.5L11.5 10L16 14.5L14.5 16Z" fillRule="EVEN_ODD" styleClass="icon-light" /></graphic></Button>
+            </HBox>
+            <Separator />
+            <VBox fx:id="result" />
+            <VBox alignment="TOP_CENTER" spacing="10">
+                <Label styleClass="subtitle" text="Deposit Section" />
+                <Label styleClass="subtitle" text="Amount:" />
+                <TextField fx:id="amountField" maxWidth="220" />
+                <Button mnemonicParsing="false" onAction="#deposit" prefHeight="32" prefWidth="220" styleClass="dark-button" text="Deposit">
+               <graphic>
+                  <SVGPath content="M0 2H18V14H0Z M9 4.5a3.5 3.5 0 1 0 0.01 0Z" fill="WHITE" fillRule="EVEN_ODD" styleClass="icon" />
+               </graphic></Button>
+                <Label fx:id="status" wrapText="true" />
+            </VBox>
+        </VBox>
+    </content>
+</ScrollPane>

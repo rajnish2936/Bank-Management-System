@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.vbank.controllers.ReportController" stylesheets="@../css/vbank.css" prefWidth="340" prefHeight="230" spacing="10" alignment="CENTER" styleClass="popup">
+    <children>
+        <Label text="Report a suggestion or bug" styleClass="subtitle" />
+        <TextArea fx:id="message" wrapText="true" prefHeight="110" />
+        <Button text="Submit" onAction="#submit" styleClass="dark-button" mnemonicParsing="false" prefWidth="150" prefHeight="30" />
+        <Label fx:id="status" />
+    </children>
+</VBox>

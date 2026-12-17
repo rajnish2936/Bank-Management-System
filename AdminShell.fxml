@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+
+<BorderPane fx:id="root" minHeight="560" minWidth="940" prefHeight="700" prefWidth="1000" styleClass="page" stylesheets="@../css/vbank.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.vbank.controllers.AdminShellController">
+    <left>
+        <VBox alignment="TOP_CENTER" minWidth="150" prefWidth="172" spacing="14" styleClass="menu">
+            <BorderPane.margin><Insets bottom="9" left="9" right="0" top="9" /></BorderPane.margin>
+            <SVGPath content="M12 0L24 6V8H0V6Z M3 10H6V19H3Z M10.5 10H13.5V19H10.5Z M18 10H21V19H18Z M0 21H24V24H0Z" styleClass="icon-bank" />
+            <Label styleClass="brand" text="VirtualBank" />
+            <Region prefHeight="10" />
+            <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#showCreateClient" prefHeight="34" styleClass="menu-button" text="Create Client"><graphic><SVGPath content="M6 0H10V6H16V10H10V16H6V10H0V6H6Z" styleClass="icon" /></graphic></Button>
+            <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#showClients" prefHeight="34" styleClass="menu-button" text="Clients"><graphic><SVGPath content="M0 1H3V4H0Z M5 1H16V4H5Z M0 7H3V10H0Z M5 7H16V10H5Z M0 13H3V16H0Z M5 13H16V16H5Z" styleClass="icon" /></graphic></Button>
+            <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#showDeposit" prefHeight="34" styleClass="menu-button" text="Deposit"><graphic><SVGPath content="M0 2H18V14H0Z M9 4.5a3.5 3.5 0 1 0 0.01 0Z" fillRule="EVEN_ODD" styleClass="icon" /></graphic></Button>
+            <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#showAdminAccount" prefHeight="36" styleClass="menu-dark" text="Admin"><graphic><SVGPath content="M8 0a4 4 0 1 0 0.01 0Z M0 16a8 6.5 0 0 1 16 0Z" styleClass="icon-light" /></graphic></Button>
+            <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#logout" prefHeight="36" styleClass="menu-dark" text="Logout"><graphic><SVGPath content="M0 3H6V5H2V14H11V10H13V16H0Z M9 0H16V7L13.5 4.5L8 10L6 8L11.500 2.500Z" styleClass="icon-light" /></graphic></Button>
+            <Region VBox.vgrow="ALWAYS" />
+        </VBox>
+    </left>
+</BorderPane>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.SVGPath?>
+
+<HBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.vbank.controllers.TransactionRowController" stylesheets="@../css/vbank.css" alignment="CENTER_LEFT" spacing="14" minHeight="54" prefHeight="54" styleClass="row">
+    <VBox alignment="CENTER" spacing="6" minWidth="20">
+        <SVGPath fx:id="inArrow" content="M16 3L10 0V2H0V4H10V6Z" />
+        <SVGPath fx:id="outArrow" content="M0 3L6 0V2H16V4H6V6Z" />
+    </VBox>
+    <Label fx:id="date" minWidth="-Infinity" styleClass="row-date" />
+    <Label fx:id="sender" HBox.hgrow="ALWAYS" maxWidth="Infinity" styleClass="small-bold" />
+    <Label fx:id="receiver" HBox.hgrow="ALWAYS" maxWidth="Infinity" styleClass="small-bold" />
+    <Button onAction="#showMessage" styleClass="bell" mnemonicParsing="false"><graphic><SVGPath content="M7 0C4 0 2.5 2.5 2.5 6V10L0 13H14L11.5 10V6C11.5 2.5 10 0 7 0Z M5 14.5a2 2 0 0 0 4 0Z" styleClass="icon" /></graphic></Button>
+    <Label fx:id="amount" minWidth="-Infinity" styleClass="amount" />
+</HBox>

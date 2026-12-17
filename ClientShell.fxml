@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.SVGPath?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.vbank.controllers.ClientShellController" stylesheets="@../css/vbank.css" fx:id="root" prefWidth="1000" prefHeight="700" minWidth="840" minHeight="560" styleClass="page">
+    <left>
+        <VBox styleClass="menu" prefWidth="172" minWidth="150" spacing="14" alignment="TOP_CENTER">
+            <BorderPane.margin><Insets top="9" right="0" bottom="9" left="9" /></BorderPane.margin>
+            <SVGPath content="M12 0L24 6V8H0V6Z M3 10H6V19H3Z M10.5 10H13.5V19H10.5Z M18 10H21V19H18Z M0 21H24V24H0Z" styleClass="icon-bank" />
+            <Label text="VBank" styleClass="brand" />
+            <Region prefHeight="10" />
+            <Button text="Dashboard" onAction="#showDashboard" styleClass="menu-button" mnemonicParsing="false" maxWidth="Infinity" prefHeight="34"><graphic><SVGPath content="M8 0L16 7H13.5V15H10V10H6V15H2.5V7H0Z" styleClass="icon" /></graphic></Button>
+            <Button text="Transaction" onAction="#showTransactions" styleClass="menu-button" mnemonicParsing="false" maxWidth="Infinity" prefHeight="34"><graphic><SVGPath content="M0 3H11V0L16 4.5L11 9V6H0Z M16 11H5V8L0 12.5L5 17V14H16Z" styleClass="icon" /></graphic></Button>
+            <Button text="Accounts" onAction="#showAccounts" styleClass="menu-button" mnemonicParsing="false" maxWidth="Infinity" prefHeight="34"><graphic><SVGPath content="M1 0H15V16H1Z M8 3a2.5 2.5 0 1 0 0.01 0Z M3.5 13a4.5 3.5 0 0 1 9 0Z" styleClass="icon" fillRule="EVEN_ODD" /></graphic></Button>
+            <Separator />
+            <Button text="Profile" onAction="#showProfile" styleClass="menu-dark" mnemonicParsing="false" maxWidth="Infinity" prefHeight="36"><graphic><SVGPath content="M8 0a4 4 0 1 0 0.01 0Z M0 16a8 6.5 0 0 1 16 0Z" styleClass="icon-light" /></graphic></Button>
+            <Button text="Logout" onAction="#logout" styleClass="menu-dark" mnemonicParsing="false" maxWidth="Infinity" prefHeight="36"><graphic><SVGPath content="M0 3H6V5H2V14H11V10H13V16H0Z M9 0H16V7L13.5 4.5L8 10L6 8L11.500 2.500Z" styleClass="icon-light" /></graphic></Button>
+            <Region VBox.vgrow="ALWAYS" />
+            <VBox alignment="CENTER" spacing="6" styleClass="report-box">
+                <Label text="Report Bug?" styleClass="small-bold" />
+                <Label text="Use this to report any errors or suggestions." wrapText="true" textAlignment="CENTER" styleClass="small" />
+                <Button text="+ Report" onAction="#report" styleClass="menu-dark" mnemonicParsing="false" />
+            </VBox>
+        </VBox>
+    </left>
+</BorderPane>
